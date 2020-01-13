@@ -37,7 +37,7 @@
 - [User Interface Mockup](https://github.com/adriancleung/vibes/wiki/User-Interface-Mockup#part-3)
 - [Storyboard Sequences](https://github.com/adriancleung/vibes/wiki/Storyboard-Sequences#part-3)
 - [Object-Oriented Analysis](https://github.com/adriancleung/vibes/wiki/UML-Class-Diagram#part-3)
-- [Java Docs](https://cmput301f19t09.github.io/vibes/)
+- [Java Docs](https://adriancleung.me/vibes)
 - [Choosing Emotions and Colours](https://github.com/adriancleung/vibes/wiki/Choosing-Emotions-and-Colours)
 
 ## Project Part 4 Deliverables
@@ -46,5 +46,5 @@
 - [User Interface Mockup](https://github.com/adriancleung/vibes/wiki/User-Interface-Mockup#part-4)
 - [Storyboard Sequences](https://github.com/adriancleung/vibes/wiki/Storyboard-Sequences#part-4)
 - [Object-Oriented Analysis](https://github.com/adriancleung/vibes/wiki/UML-Class-Diagram#part-4)
-- [Java Docs](https://cmput301f19t09.github.io/vibes/)
+- [Java Docs](https://adriancleung.me/vibes)
 - [Credits](https://github.com/adriancleung/vibes/wiki/Credits)
