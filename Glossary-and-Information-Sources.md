@@ -27,7 +27,7 @@ On this page, you are going to find any special terminology we have in the appli
 - **Mood context:** The users can post reasonings for their moods.
 
 ### Choosing Emotions and Colours
-You can find more information on how we picked emotions on this [page](https://github.com/CMPUT301F19T09/vibes/wiki/Choosing-Emotions-and-Colours).
+You can find more information on how we picked emotions on this [page](https://github.com/adriancleung/vibes/wiki/Choosing-Emotions-and-Colours).
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
@@ -63,7 +63,7 @@ Mood definitions are taken from:
 ### License
 MIT License
 
-Copyright (c) 2019 CMPUT301F19T09
+Copyright (c) 2020 Adrian Leung
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
